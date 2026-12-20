@@ -1,0 +1,23 @@
+[project]
+name = "agentic-ic-memo-synthesizer"
+version = "0.1.0"
+description = "4-agent Investment Committee (IC) memo orchestrator combining deterministic Python peer comps, citation-grounded filing retrieval, adversarial red-teaming, and a numerical grounding critic."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "pydantic>=2.9.0",
+  "pydantic-settings>=2.6.0",
+  "httpx>=0.27.2",
+  "openai>=1.55.0",
+  "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["backend/tests"]

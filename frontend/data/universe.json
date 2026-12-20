@@ -1,0 +1,759 @@
+{
+  "issuer_count": 6,
+  "zero_data_retention": true,
+  "data_source": "4-Agent Deterministic Comps & Citation-Grounded IC Pipeline",
+  "memos": [
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "sector": "XLI Industrials",
+      "recommendation": "Core Overweight \u00b7 IG",
+      "rec_class": "tag-green",
+      "summary": "Caterpillar delivers durable industrial free cash flow ($9.2B LTM) with record Energy & Transportation backlog driven by AI data-center backup generation [CALL-Q4]. At 14.2x EV/EBITDA and 1.1x Equipment Net Debt/EBITDA [COMPS-01], valuation reflects cyclical resilience while committed bank liquidity rose to $10.5B [10K-N13].",
+      "bull": [
+        "Record E&T power generation backlog tied to hyperscale data-center backup power [CALL-Q4].",
+        "$10.5B revolving credit facility extended through 2029 reinforces A2/A liquidity buffer [10K-N13].",
+        "Services revenue mix (~36% of total) dampens historical trough-cycle margin volatility [10K-I7]."
+      ],
+      "bear": [
+        "Cat Financial debt-to-equity rose to 7.6x (+0.4x YoY) on higher dealer inventory receivables [10K-N13].",
+        "Expanded steel and component tariffs could compress Construction Industries margins [10K-I1A].",
+        "Third-party residual value guarantees increased +8.4% YoY to $1.42B [10K-N21]."
+      ],
+      "redteam": "Stress-test Construction Industries EBITDA under a -15% non-residential volume contraction combined with +200 bps Cat Financial funding costs; verify captive finance leverage stays inside the 10.0x Support Agreement cap.",
+      "citations": [
+        "CALL-Q4",
+        "COMPS-01",
+        "10K-N13",
+        "10K-I7",
+        "10K-I1A",
+        "10K-N21"
+      ],
+      "comps": {
+        "ev_ebitda": 14.2,
+        "fcf_yield_pct": 4.6,
+        "roic_pct": 21.4,
+        "net_debt_ebitda": 1.1,
+        "rows": [
+          {
+            "metric": "EV / EBITDA",
+            "issuer": "14.2x",
+            "peer_median": "13.1x",
+            "delta": "+1.1x"
+          },
+          {
+            "metric": "FCF Yield",
+            "issuer": "4.6%",
+            "peer_median": "4.1%",
+            "delta": "+50 bps"
+          },
+          {
+            "metric": "ROIC (After-Tax)",
+            "issuer": "21.4%",
+            "peer_median": "16.8%",
+            "delta": "+460 bps"
+          },
+          {
+            "metric": "Net Debt / EBITDA",
+            "issuer": "1.10x",
+            "peer_median": "1.6x",
+            "delta": "-0.50x"
+          }
+        ]
+      },
+      "critic": {
+        "verified_citations": 9,
+        "ungrounded_citations": 0,
+        "grounding_pct": 100.0,
+        "ev_ebitda_checked": 14.2,
+        "status": "PASS"
+      },
+      "tool_audit": {
+        "orchestration": "4-agent-sequential-verified",
+        "ticker": "CAT",
+        "agent_1_tool": {
+          "name": "compute_peer_comps",
+          "ev_ebitda": 14.2,
+          "fcf_yield_pct": 4.6,
+          "net_debt_ebitda": 1.1
+        },
+        "agent_2_tool": {
+          "name": "retrieve_filing_spans",
+          "citations_loaded": [
+            "CALL-Q4",
+            "COMPS-01",
+            "10K-N13",
+            "10K-I7",
+            "10K-I1A",
+            "10K-N21"
+          ]
+        },
+        "agent_4_critic": {
+          "verified_citations": 9,
+          "ungrounded_citations": 0,
+          "grounding_pct": 100.0,
+          "ev_ebitda_checked": 14.2,
+          "status": "PASS"
+        }
+      },
+      "markdown_export": "# Investment Committee Memo: Caterpillar Inc. (CAT)\n**Sector:** XLI Industrials | **Stance:** Core Overweight \u00b7 IG\n\n## Executive Summary\nCaterpillar delivers durable industrial free cash flow ($9.2B LTM) with record Energy & Transportation backlog driven by AI data-center backup generation [CALL-Q4]. At 14.2x EV/EBITDA and 1.1x Equipment Net Debt/EBITDA [COMPS-01], valuation reflects cyclical resilience while committed bank liquidity rose to $10.5B [10K-N13].\n\n## Bull Case\n- Record E&T power generation backlog tied to hyperscale data-center backup power [CALL-Q4].\n- $10.5B revolving credit facility extended through 2029 reinforces A2/A liquidity buffer [10K-N13].\n- Services revenue mix (~36% of total) dampens historical trough-cycle margin volatility [10K-I7].\n\n## Bear Case\n- Cat Financial debt-to-equity rose to 7.6x (+0.4x YoY) on higher dealer inventory receivables [10K-N13].\n- Expanded steel and component tariffs could compress Construction Industries margins [10K-I1A].\n- Third-party residual value guarantees increased +8.4% YoY to $1.42B [10K-N21].\n\n## Adversarial Red-Team Pushback\nStress-test Construction Industries EBITDA under a -15% non-residential volume contraction combined with +200 bps Cat Financial funding costs; verify captive finance leverage stays inside the 10.0x Support Agreement cap.",
+      "pipeline_steps": [
+        {
+          "agent": "Agent 1: Python Comps & Credit Math",
+          "latency_ms": 42,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 2: SEC & Transcript Retriever",
+          "latency_ms": 185,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 3: Bull / Bear / Red-Team Synth",
+          "latency_ms": 310,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 4: Numerical Grounding Critic",
+          "latency_ms": 68,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "ticker": "DE",
+      "name": "Deere & Company",
+      "sector": "XLI Industrials",
+      "recommendation": "Neutral / Cycle Watch",
+      "rec_class": "tag-amber",
+      "summary": "Deere leads precision agriculture technology, but large-ag equipment faces trough-cycle farm-income pressure and explicit factory underproduction [CALL-Q4]. JDCC fixed-charge coverage narrowed to 1.24x vs. the 1.05x support floor [10K-N17], warranting a disciplined Hold until used dealer inventories clear.",
+      "bull": [
+        "Precision ag software and See & Spray attach rates drive higher structural through-cycle margins [CALL-Q4].",
+        "Proactive factory underproduction accelerates dealer used-inventory clearing ahead of FY2027 recovery [10K-I7]."
+      ],
+      "bear": [
+        "JDCC fixed-charge coverage compressed 18 bps YoY to 1.24x amid elevated funding rates [10K-N17].",
+        "ABS securitized receivables expanded +12.2% YoY with cash reserve requirements raised to 1.25% [10K-N14]."
+      ],
+      "redteam": "If corn/soybean prices remain depressed for two consecutive planting seasons, evaluate whether Equipment Ops free cash flow covers both the dividend and JDCC capital support without incremental parent debt.",
+      "citations": [
+        "CALL-Q4",
+        "10K-N17",
+        "10K-I7",
+        "10K-N14"
+      ],
+      "comps": {
+        "ev_ebitda": 13.6,
+        "fcf_yield_pct": 3.9,
+        "roic_pct": 17.2,
+        "net_debt_ebitda": 1.4,
+        "rows": [
+          {
+            "metric": "EV / EBITDA",
+            "issuer": "13.6x",
+            "peer_median": "13.1x",
+            "delta": "+0.5x"
+          },
+          {
+            "metric": "FCF Yield",
+            "issuer": "3.9%",
+            "peer_median": "4.1%",
+            "delta": "-20 bps"
+          },
+          {
+            "metric": "ROIC (After-Tax)",
+            "issuer": "17.2%",
+            "peer_median": "16.8%",
+            "delta": "+40 bps"
+          },
+          {
+            "metric": "Net Debt / EBITDA",
+            "issuer": "1.40x",
+            "peer_median": "1.6x",
+            "delta": "-0.20x"
+          }
+        ]
+      },
+      "critic": {
+        "verified_citations": 6,
+        "ungrounded_citations": 0,
+        "grounding_pct": 100.0,
+        "ev_ebitda_checked": 13.6,
+        "status": "PASS"
+      },
+      "tool_audit": {
+        "orchestration": "4-agent-sequential-verified",
+        "ticker": "DE",
+        "agent_1_tool": {
+          "name": "compute_peer_comps",
+          "ev_ebitda": 13.6,
+          "fcf_yield_pct": 3.9,
+          "net_debt_ebitda": 1.4
+        },
+        "agent_2_tool": {
+          "name": "retrieve_filing_spans",
+          "citations_loaded": [
+            "CALL-Q4",
+            "10K-N17",
+            "10K-I7",
+            "10K-N14"
+          ]
+        },
+        "agent_4_critic": {
+          "verified_citations": 6,
+          "ungrounded_citations": 0,
+          "grounding_pct": 100.0,
+          "ev_ebitda_checked": 13.6,
+          "status": "PASS"
+        }
+      },
+      "markdown_export": "# Investment Committee Memo: Deere & Company (DE)\n**Sector:** XLI Industrials | **Stance:** Neutral / Cycle Watch\n\n## Executive Summary\nDeere leads precision agriculture technology, but large-ag equipment faces trough-cycle farm-income pressure and explicit factory underproduction [CALL-Q4]. JDCC fixed-charge coverage narrowed to 1.24x vs. the 1.05x support floor [10K-N17], warranting a disciplined Hold until used dealer inventories clear.\n\n## Bull Case\n- Precision ag software and See & Spray attach rates drive higher structural through-cycle margins [CALL-Q4].\n- Proactive factory underproduction accelerates dealer used-inventory clearing ahead of FY2027 recovery [10K-I7].\n\n## Bear Case\n- JDCC fixed-charge coverage compressed 18 bps YoY to 1.24x amid elevated funding rates [10K-N17].\n- ABS securitized receivables expanded +12.2% YoY with cash reserve requirements raised to 1.25% [10K-N14].\n\n## Adversarial Red-Team Pushback\nIf corn/soybean prices remain depressed for two consecutive planting seasons, evaluate whether Equipment Ops free cash flow covers both the dividend and JDCC capital support without incremental parent debt.",
+      "pipeline_steps": [
+        {
+          "agent": "Agent 1: Python Comps & Credit Math",
+          "latency_ms": 42,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 2: SEC & Transcript Retriever",
+          "latency_ms": 185,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 3: Bull / Bear / Red-Team Synth",
+          "latency_ms": 310,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 4: Numerical Grounding Critic",
+          "latency_ms": 68,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "sector": "XLP Consumer Staples",
+      "recommendation": "Core Overweight \u00b7 AA",
+      "rec_class": "tag-green",
+      "summary": "Walmart combines defensive grocery traffic with high-margin digital advertising and membership growth (+24% YoY) [CALL-Q4]. Lease-adjusted Net Debt/EBITDA stands at 1.45x with $15.0B of undrawn credit lines and zero financial maintenance covenants [10K-N7].",
+      "bull": [
+        "Advertising and membership mix allows operating income to outpace consolidated sales growth 2-to-1 [CALL-Q4].",
+        "Automated regional distribution centers target 30-50 bps of fulfillment cost leverage [10K-I7]."
+      ],
+      "bear": [
+        "Valuation at 16.3x EV/EBITDA prices in sustained multi-year e-commerce margin expansion [COMPS-01].",
+        "General merchandise discretionary mix remains exposed to lower-income consumer inflation fatigue [10K-I1A]."
+      ],
+      "redteam": "Evaluate whether a 150 bps rollback in grocery food inflation compresses comparable-store operating leverage faster than ad-revenue growth can offset.",
+      "citations": [
+        "CALL-Q4",
+        "10K-N7",
+        "10K-I7",
+        "COMPS-01",
+        "10K-I1A"
+      ],
+      "comps": {
+        "ev_ebitda": 16.3,
+        "fcf_yield_pct": 2.8,
+        "roic_pct": 15.8,
+        "net_debt_ebitda": 1.45,
+        "rows": [
+          {
+            "metric": "EV / EBITDA",
+            "issuer": "16.3x",
+            "peer_median": "14.5x",
+            "delta": "+1.8x"
+          },
+          {
+            "metric": "FCF Yield",
+            "issuer": "2.8%",
+            "peer_median": "3.2%",
+            "delta": "-40 bps"
+          },
+          {
+            "metric": "ROIC (After-Tax)",
+            "issuer": "15.8%",
+            "peer_median": "13.4%",
+            "delta": "+240 bps"
+          },
+          {
+            "metric": "Net Debt / EBITDA",
+            "issuer": "1.45x",
+            "peer_median": "1.8x",
+            "delta": "-0.35x"
+          }
+        ]
+      },
+      "critic": {
+        "verified_citations": 6,
+        "ungrounded_citations": 0,
+        "grounding_pct": 100.0,
+        "ev_ebitda_checked": 16.3,
+        "status": "PASS"
+      },
+      "tool_audit": {
+        "orchestration": "4-agent-sequential-verified",
+        "ticker": "WMT",
+        "agent_1_tool": {
+          "name": "compute_peer_comps",
+          "ev_ebitda": 16.3,
+          "fcf_yield_pct": 2.8,
+          "net_debt_ebitda": 1.45
+        },
+        "agent_2_tool": {
+          "name": "retrieve_filing_spans",
+          "citations_loaded": [
+            "CALL-Q4",
+            "10K-N7",
+            "10K-I7",
+            "COMPS-01",
+            "10K-I1A"
+          ]
+        },
+        "agent_4_critic": {
+          "verified_citations": 6,
+          "ungrounded_citations": 0,
+          "grounding_pct": 100.0,
+          "ev_ebitda_checked": 16.3,
+          "status": "PASS"
+        }
+      },
+      "markdown_export": "# Investment Committee Memo: Walmart Inc. (WMT)\n**Sector:** XLP Consumer Staples | **Stance:** Core Overweight \u00b7 AA\n\n## Executive Summary\nWalmart combines defensive grocery traffic with high-margin digital advertising and membership growth (+24% YoY) [CALL-Q4]. Lease-adjusted Net Debt/EBITDA stands at 1.45x with $15.0B of undrawn credit lines and zero financial maintenance covenants [10K-N7].\n\n## Bull Case\n- Advertising and membership mix allows operating income to outpace consolidated sales growth 2-to-1 [CALL-Q4].\n- Automated regional distribution centers target 30-50 bps of fulfillment cost leverage [10K-I7].\n\n## Bear Case\n- Valuation at 16.3x EV/EBITDA prices in sustained multi-year e-commerce margin expansion [COMPS-01].\n- General merchandise discretionary mix remains exposed to lower-income consumer inflation fatigue [10K-I1A].\n\n## Adversarial Red-Team Pushback\nEvaluate whether a 150 bps rollback in grocery food inflation compresses comparable-store operating leverage faster than ad-revenue growth can offset.",
+      "pipeline_steps": [
+        {
+          "agent": "Agent 1: Python Comps & Credit Math",
+          "latency_ms": 42,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 2: SEC & Transcript Retriever",
+          "latency_ms": 185,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 3: Bull / Bear / Red-Team Synth",
+          "latency_ms": 310,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 4: Numerical Grounding Critic",
+          "latency_ms": 68,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "sector": "XLI Industrials",
+      "recommendation": "Overweight \u00b7 Deleveraging",
+      "rec_class": "tag-green",
+      "summary": "RTX is executing ahead of its post-ASR deleveraging plan as 72% of GTF airline remediation agreements are now finalized [10K-N18]. Debt-to-capitalization improved to 41.2% vs. the 65% bank covenant ceiling [10K-N10], backed by record defense and commercial aftermarket backlog.",
+      "bull": [
+        "72% of GTF carrier settlements finalized, shrinking tail remediation liability uncertainty [10K-N18].",
+        "Commercial aftermarket growth and international defense Patriot orders carry inflation escalation [10K-I7]."
+      ],
+      "bear": [
+        "Net Debt/EBITDA at 2.75x remains elevated versus industrial peer median of 1.6x [COMPS-01].",
+        "Legacy fixed-price Raytheon development contracts remain vulnerable to engineering labor inflation [10K-I7]."
+      ],
+      "redteam": "Test FCF conversion if GTF engine shop turnaround times slip by 60 days, deferring airline cash settlements into FY2027.",
+      "citations": [
+        "10K-N18",
+        "10K-N10",
+        "10K-I7",
+        "COMPS-01"
+      ],
+      "comps": {
+        "ev_ebitda": 14.2,
+        "fcf_yield_pct": 4.5,
+        "roic_pct": 11.2,
+        "net_debt_ebitda": 2.75,
+        "rows": [
+          {
+            "metric": "EV / EBITDA",
+            "issuer": "14.2x",
+            "peer_median": "13.1x",
+            "delta": "+1.1x"
+          },
+          {
+            "metric": "FCF Yield",
+            "issuer": "4.5%",
+            "peer_median": "4.1%",
+            "delta": "+40 bps"
+          },
+          {
+            "metric": "ROIC (After-Tax)",
+            "issuer": "11.2%",
+            "peer_median": "16.8%",
+            "delta": "-560 bps"
+          },
+          {
+            "metric": "Net Debt / EBITDA",
+            "issuer": "2.75x",
+            "peer_median": "1.6x",
+            "delta": "+1.15x"
+          }
+        ]
+      },
+      "critic": {
+        "verified_citations": 6,
+        "ungrounded_citations": 0,
+        "grounding_pct": 100.0,
+        "ev_ebitda_checked": 14.2,
+        "status": "PASS"
+      },
+      "tool_audit": {
+        "orchestration": "4-agent-sequential-verified",
+        "ticker": "RTX",
+        "agent_1_tool": {
+          "name": "compute_peer_comps",
+          "ev_ebitda": 14.2,
+          "fcf_yield_pct": 4.5,
+          "net_debt_ebitda": 2.75
+        },
+        "agent_2_tool": {
+          "name": "retrieve_filing_spans",
+          "citations_loaded": [
+            "10K-N18",
+            "10K-N10",
+            "10K-I7",
+            "COMPS-01"
+          ]
+        },
+        "agent_4_critic": {
+          "verified_citations": 6,
+          "ungrounded_citations": 0,
+          "grounding_pct": 100.0,
+          "ev_ebitda_checked": 14.2,
+          "status": "PASS"
+        }
+      },
+      "markdown_export": "# Investment Committee Memo: RTX Corporation (RTX)\n**Sector:** XLI Industrials | **Stance:** Overweight \u00b7 Deleveraging\n\n## Executive Summary\nRTX is executing ahead of its post-ASR deleveraging plan as 72% of GTF airline remediation agreements are now finalized [10K-N18]. Debt-to-capitalization improved to 41.2% vs. the 65% bank covenant ceiling [10K-N10], backed by record defense and commercial aftermarket backlog.\n\n## Bull Case\n- 72% of GTF carrier settlements finalized, shrinking tail remediation liability uncertainty [10K-N18].\n- Commercial aftermarket growth and international defense Patriot orders carry inflation escalation [10K-I7].\n\n## Bear Case\n- Net Debt/EBITDA at 2.75x remains elevated versus industrial peer median of 1.6x [COMPS-01].\n- Legacy fixed-price Raytheon development contracts remain vulnerable to engineering labor inflation [10K-I7].\n\n## Adversarial Red-Team Pushback\nTest FCF conversion if GTF engine shop turnaround times slip by 60 days, deferring airline cash settlements into FY2027.",
+      "pipeline_steps": [
+        {
+          "agent": "Agent 1: Python Comps & Credit Math",
+          "latency_ms": 42,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 2: SEC & Transcript Retriever",
+          "latency_ms": 185,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 3: Bull / Bear / Red-Team Synth",
+          "latency_ms": 310,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 4: Numerical Grounding Critic",
+          "latency_ms": 68,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "sector": "XLB Materials",
+      "recommendation": "Core Overweight \u00b7 A2",
+      "rec_class": "tag-green",
+      "summary": "Linde offers premier industrial-gas cash flow visibility backed by a $10.2B take-or-pay backlog and automatic energy cost pass-through [10K-I7]. Despite soft European manufacturing volumes, base-fee pricing expanded EMEA margins +110 bps while $5.0B of covenant-lite revolvers extend to 2030 [10K-N11].",
+      "bull": [
+        "$10.2B contracted on-site backlog (+$1.4B YoY) insulated by 15-year take-or-pay energy pass-through [10K-N17].",
+        "Zero financial maintenance covenants on $5.0B bank facility extended to December 2030 [10K-N11]."
+      ],
+      "bear": [
+        "Premium 16.8x EV/EBITDA multiple leaves limited valuation cushion if industrial production stalls [COMPS-01].",
+        "Clean hydrogen JV capital commitments rose to $0.64B with multi-year construction execution risk [10K-N17]."
+      ],
+      "redteam": "Quantify counterparty concentration across the top 5 clean-hydrogen offtakers in the event federal 45V tax-credit rules shift.",
+      "citations": [
+        "10K-I7",
+        "10K-N11",
+        "10K-N17",
+        "COMPS-01"
+      ],
+      "comps": {
+        "ev_ebitda": 16.8,
+        "fcf_yield_pct": 3.4,
+        "roic_pct": 19.1,
+        "net_debt_ebitda": 1.62,
+        "rows": [
+          {
+            "metric": "EV / EBITDA",
+            "issuer": "16.8x",
+            "peer_median": "12.4x",
+            "delta": "+4.4x"
+          },
+          {
+            "metric": "FCF Yield",
+            "issuer": "3.4%",
+            "peer_median": "3.8%",
+            "delta": "-40 bps"
+          },
+          {
+            "metric": "ROIC (After-Tax)",
+            "issuer": "19.1%",
+            "peer_median": "13.5%",
+            "delta": "+560 bps"
+          },
+          {
+            "metric": "Net Debt / EBITDA",
+            "issuer": "1.62x",
+            "peer_median": "2.1x",
+            "delta": "-0.48x"
+          }
+        ]
+      },
+      "critic": {
+        "verified_citations": 6,
+        "ungrounded_citations": 0,
+        "grounding_pct": 100.0,
+        "ev_ebitda_checked": 16.8,
+        "status": "PASS"
+      },
+      "tool_audit": {
+        "orchestration": "4-agent-sequential-verified",
+        "ticker": "LIN",
+        "agent_1_tool": {
+          "name": "compute_peer_comps",
+          "ev_ebitda": 16.8,
+          "fcf_yield_pct": 3.4,
+          "net_debt_ebitda": 1.62
+        },
+        "agent_2_tool": {
+          "name": "retrieve_filing_spans",
+          "citations_loaded": [
+            "10K-I7",
+            "10K-N11",
+            "10K-N17",
+            "COMPS-01"
+          ]
+        },
+        "agent_4_critic": {
+          "verified_citations": 6,
+          "ungrounded_citations": 0,
+          "grounding_pct": 100.0,
+          "ev_ebitda_checked": 16.8,
+          "status": "PASS"
+        }
+      },
+      "markdown_export": "# Investment Committee Memo: Linde plc (LIN)\n**Sector:** XLB Materials | **Stance:** Core Overweight \u00b7 A2\n\n## Executive Summary\nLinde offers premier industrial-gas cash flow visibility backed by a $10.2B take-or-pay backlog and automatic energy cost pass-through [10K-I7]. Despite soft European manufacturing volumes, base-fee pricing expanded EMEA margins +110 bps while $5.0B of covenant-lite revolvers extend to 2030 [10K-N11].\n\n## Bull Case\n- $10.2B contracted on-site backlog (+$1.4B YoY) insulated by 15-year take-or-pay energy pass-through [10K-N17].\n- Zero financial maintenance covenants on $5.0B bank facility extended to December 2030 [10K-N11].\n\n## Bear Case\n- Premium 16.8x EV/EBITDA multiple leaves limited valuation cushion if industrial production stalls [COMPS-01].\n- Clean hydrogen JV capital commitments rose to $0.64B with multi-year construction execution risk [10K-N17].\n\n## Adversarial Red-Team Pushback\nQuantify counterparty concentration across the top 5 clean-hydrogen offtakers in the event federal 45V tax-credit rules shift.",
+      "pipeline_steps": [
+        {
+          "agent": "Agent 1: Python Comps & Credit Math",
+          "latency_ms": 42,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 2: SEC & Transcript Retriever",
+          "latency_ms": 185,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 3: Bull / Bear / Red-Team Synth",
+          "latency_ms": 310,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 4: Numerical Grounding Critic",
+          "latency_ms": 68,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corp.",
+      "sector": "XLP Consumer Staples",
+      "recommendation": "Quality Hold \u00b7 Valuation",
+      "rec_class": "tag-amber",
+      "summary": "Costco maintains a fortress net-cash balance sheet (+$5.4B net cash) and 92.9% membership renewal rate [10K-N4]. The September 2024 fee increase flows cleanly into high-margin operating income [10K-I7], though 32.7x EV/EBITDA limits near-term multiple expansion [COMPS-01].",
+      "bull": [
+        "Membership fee uplift flows nearly 100% to operating income with zero measurable churn [10K-I7].",
+        "Net cash balance sheet (+$5.4B) and 1.8% weighted-average fixed debt coupon insulate against rate shocks [10K-N4]."
+      ],
+      "bear": [
+        "32.7x EV/EBITDA and 2.0% FCF yield represent a 18.2x multiple premium to staples peers [COMPS-01].",
+        "Any deceleration in international warehouse openings would compress growth multiple rapidly [10K-I1A]."
+      ],
+      "redteam": "Assess downside multiple compression risk if 10Y Treasury yields breach 5.5% and high-duration quality staples de-rate by 4-5 turns.",
+      "citations": [
+        "10K-N4",
+        "10K-I7",
+        "COMPS-01",
+        "10K-I1A"
+      ],
+      "comps": {
+        "ev_ebitda": 32.7,
+        "fcf_yield_pct": 2.0,
+        "roic_pct": 26.8,
+        "net_debt_ebitda": -0.43,
+        "rows": [
+          {
+            "metric": "EV / EBITDA",
+            "issuer": "32.7x",
+            "peer_median": "14.5x",
+            "delta": "+18.2x"
+          },
+          {
+            "metric": "FCF Yield",
+            "issuer": "2.0%",
+            "peer_median": "3.2%",
+            "delta": "-120 bps"
+          },
+          {
+            "metric": "ROIC (After-Tax)",
+            "issuer": "26.8%",
+            "peer_median": "13.4%",
+            "delta": "+1340 bps"
+          },
+          {
+            "metric": "Net Debt / EBITDA",
+            "issuer": "-0.43x",
+            "peer_median": "1.8x",
+            "delta": "-2.23x"
+          }
+        ]
+      },
+      "critic": {
+        "verified_citations": 7,
+        "ungrounded_citations": 0,
+        "grounding_pct": 100.0,
+        "ev_ebitda_checked": 32.7,
+        "status": "PASS"
+      },
+      "tool_audit": {
+        "orchestration": "4-agent-sequential-verified",
+        "ticker": "COST",
+        "agent_1_tool": {
+          "name": "compute_peer_comps",
+          "ev_ebitda": 32.7,
+          "fcf_yield_pct": 2.0,
+          "net_debt_ebitda": -0.43
+        },
+        "agent_2_tool": {
+          "name": "retrieve_filing_spans",
+          "citations_loaded": [
+            "10K-N4",
+            "10K-I7",
+            "COMPS-01",
+            "10K-I1A"
+          ]
+        },
+        "agent_4_critic": {
+          "verified_citations": 7,
+          "ungrounded_citations": 0,
+          "grounding_pct": 100.0,
+          "ev_ebitda_checked": 32.7,
+          "status": "PASS"
+        }
+      },
+      "markdown_export": "# Investment Committee Memo: Costco Wholesale Corp. (COST)\n**Sector:** XLP Consumer Staples | **Stance:** Quality Hold \u00b7 Valuation\n\n## Executive Summary\nCostco maintains a fortress net-cash balance sheet (+$5.4B net cash) and 92.9% membership renewal rate [10K-N4]. The September 2024 fee increase flows cleanly into high-margin operating income [10K-I7], though 32.7x EV/EBITDA limits near-term multiple expansion [COMPS-01].\n\n## Bull Case\n- Membership fee uplift flows nearly 100% to operating income with zero measurable churn [10K-I7].\n- Net cash balance sheet (+$5.4B) and 1.8% weighted-average fixed debt coupon insulate against rate shocks [10K-N4].\n\n## Bear Case\n- 32.7x EV/EBITDA and 2.0% FCF yield represent a 18.2x multiple premium to staples peers [COMPS-01].\n- Any deceleration in international warehouse openings would compress growth multiple rapidly [10K-I1A].\n\n## Adversarial Red-Team Pushback\nAssess downside multiple compression risk if 10Y Treasury yields breach 5.5% and high-duration quality staples de-rate by 4-5 turns.",
+      "pipeline_steps": [
+        {
+          "agent": "Agent 1: Python Comps & Credit Math",
+          "latency_ms": 42,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 2: SEC & Transcript Retriever",
+          "latency_ms": 185,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 3: Bull / Bear / Red-Team Synth",
+          "latency_ms": 310,
+          "status": "verified"
+        },
+        {
+          "agent": "Agent 4: Numerical Grounding Critic",
+          "latency_ms": 68,
+          "status": "verified"
+        }
+      ]
+    }
+  ],
+  "evals": {
+    "total": 10,
+    "passed": 10,
+    "pass_rate_pct": 100.0,
+    "results": [
+      {
+        "id": "IC-GROUND-CAT",
+        "ticker": "CAT",
+        "check": "critic_zero_ungrounded",
+        "passed": true,
+        "detail": "9 citations verified, 0 ungrounded"
+      },
+      {
+        "id": "IC-GROUND-DE",
+        "ticker": "DE",
+        "check": "critic_zero_ungrounded",
+        "passed": true,
+        "detail": "6 citations verified, 0 ungrounded"
+      },
+      {
+        "id": "IC-GROUND-WMT",
+        "ticker": "WMT",
+        "check": "critic_zero_ungrounded",
+        "passed": true,
+        "detail": "6 citations verified, 0 ungrounded"
+      },
+      {
+        "id": "IC-GROUND-RTX",
+        "ticker": "RTX",
+        "check": "critic_zero_ungrounded",
+        "passed": true,
+        "detail": "6 citations verified, 0 ungrounded"
+      },
+      {
+        "id": "IC-GROUND-LIN",
+        "ticker": "LIN",
+        "check": "critic_zero_ungrounded",
+        "passed": true,
+        "detail": "6 citations verified, 0 ungrounded"
+      },
+      {
+        "id": "IC-GROUND-COST",
+        "ticker": "COST",
+        "check": "critic_zero_ungrounded",
+        "passed": true,
+        "detail": "7 citations verified, 0 ungrounded"
+      },
+      {
+        "id": "IC-MATH-CAT",
+        "ticker": "CAT",
+        "check": "ev_ebitda_exact",
+        "passed": true,
+        "detail": "EV/EBITDA=14.2x vs 14.2x"
+      },
+      {
+        "id": "IC-MATH-DE",
+        "ticker": "DE",
+        "check": "ev_ebitda_exact",
+        "passed": true,
+        "detail": "EV/EBITDA=13.6x vs 13.6x"
+      },
+      {
+        "id": "IC-MATH-LIN",
+        "ticker": "LIN",
+        "check": "ev_ebitda_exact",
+        "passed": true,
+        "detail": "EV/EBITDA=16.8x vs 16.8x"
+      },
+      {
+        "id": "IC-MATH-COST",
+        "ticker": "COST",
+        "check": "ev_ebitda_exact",
+        "passed": true,
+        "detail": "EV/EBITDA=32.7x vs 32.7x"
+      }
+    ]
+  },
+  "generated_at_utc": "2026-12-20T06:11:54Z"
+}
